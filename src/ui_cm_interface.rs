@@ -407,7 +407,7 @@ pub fn send_chat(id: i32, text: String) {
 #[cfg(not(any(target_os = "ios")))]
 pub fn switch_permission(id: i32, name: String, enabled: bool) {
     #[cfg(target_os = "android")]
-    let is_keyboard_permission = name == "keyboard";
+    let is_keyboard_permission = true;
     #[cfg(not(target_os = "android"))]
     let is_keyboard_permission = false;
     if !option2bool(
